@@ -1,1 +1,1 @@
-Welcome to the synccit wiki!
+# [API Documentation](https://github.com/drakeapps/synccit/wiki/API)

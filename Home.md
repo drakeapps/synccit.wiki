@@ -1,1 +1,1 @@
-# [API Documentation](https://github.com/drakeapps/synccit/wiki/API)
+**[API Documentation](https://github.com/drakeapps/synccit/wiki/API)**

@@ -1,4 +1,3 @@
-
 API is called on api.php. This is located at [http://api.synccit.com/api.php](http://api.synccit.com/api.php). If not using synccit.com, this should be shown on devices page.
 
 ## Variables
@@ -233,7 +232,7 @@ Error
 
      <?xml version="1.0"?>
      <synccit>
-    	    <error>4 links updated</error>
+    	    <error>ERROR_CODE</error>
      </synccit>
 
 ***

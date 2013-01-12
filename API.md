@@ -4,7 +4,7 @@ Basic idea. When someone clicks on a link on reddit, the ID of link clicked is s
 
 The API includes 2 variables. The API version and revision. The version is only changed when major changes to the API occur and will break older uses of it. The revision is for smaller changes. This usually means adding features or small changes that don't break any older use of the API.
 
-To determine the version and revision of the API being used, check the headers sent by api.php. `curl -I http://api.synccit.com/api.php` gives me `X-API: 1` and `X-Revision: 8`. To see how revisions change, you can check [the api.php history](https://github.com/drakeapps/synccit/commits/master/api/api.php). 
+To determine the version and revision of the API being used, check the headers sent by api.php. `curl -I http://api.synccit.com/api.php` gives me `X-API: 1` and `X-Revision: 10`. To see how revisions change, you can check [the api.php history](https://github.com/drakeapps/synccit/commits/master/api/api.php). 
 
 **Auth code and passwords**
 
